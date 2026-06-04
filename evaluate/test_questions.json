@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "question": "铁路线路的最小曲线半径是多少？",
+    "category": "CORRECT",
+    "description": "文档中应有明确答案的问题"
+  },
+  {
+    "id": 2,
+    "question": "铁路信号系统中，红色信号灯表示什么含义？",
+    "category": "CORRECT",
+    "description": "文档中应有明确答案的问题"
+  },
+  {
+    "id": 3,
+    "question": "铁路轨道的标准轨距是多少毫米？",
+    "category": "CORRECT",
+    "description": "文档中应有明确答案的问题"
+  },
+  {
+    "id": 4,
+    "question": "铁路桥梁的设计荷载标准是什么？",
+    "category": "CORRECT",
+    "description": "文档中应有明确答案的问题"
+  },
+  {
+    "id": 5,
+    "question": "列车制动距离的计算公式是什么？",
+    "category": "CORRECT",
+    "description": "文档中应有明确答案的问题"
+  },
+  {
+    "id": 6,
+    "question": "2024年中国高铁的总运营里程是多少？",
+    "category": "INCORRECT",
+    "description": "文档中完全没有相关信息的问题（需Web搜索）"
+  },
+  {
+    "id": 7,
+    "question": "全球最快的磁悬浮列车时速是多少？",
+    "category": "INCORRECT",
+    "description": "文档中完全没有相关信息的问题（需Web搜索）"
+  },
+  {
+    "id": 8,
+    "question": "日本新干线使用什么型号的列车？",
+    "category": "INCORRECT",
+    "description": "文档中完全没有相关信息的问题（需Web搜索）"
+  },
+  {
+    "id": 9,
+    "question": "铁路客运站的候车室面积如何计算？",
+    "category": "INCORRECT",
+    "description": "文档中完全没有相关信息的问题（需Web搜索）"
+  },
+  {
+    "id": 10,
+    "question": "铁路道岔的养护周期一般是多久？",
+    "category": "AMBIGUOUS",
+    "description": "文档中有部分相关但不完整信息的问题"
+  },
+  {
+    "id": 11,
+    "question": "铁路钢轨的疲劳寿命如何评估？",
+    "category": "AMBIGUOUS",
+    "description": "文档中有部分相关但不完整信息的问题"
+  },
+  {
+    "id": 12,
+    "question": "高速铁路的噪声控制标准是什么？",
+    "category": "AMBIGUOUS",
+    "description": "文档中有部分相关但不完整信息的问题"
+  },
+  {
+    "id": 13,
+    "question": "铁路隧道的通风设计要求有哪些？",
+    "category": "AMBIGUOUS",
+    "description": "文档中有部分相关但不完整信息的问题"
+  },
+  {
+    "id": 14,
+    "question": "铁路电力牵引系统的供电方式有哪几种？",
+    "category": "AMBIGUOUS",
+    "description": "文档中有部分相关但不完整信息的问题"
+  }
+]
